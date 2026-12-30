@@ -2,6 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: inter;
+}
+
+@font-face {
+  font-family: inter-fonts;
+  src: url(./fonts/Montserrat-Italic-VariableFont_wght.ttf);
+  
+}
 }
 
 /* header starts here */
